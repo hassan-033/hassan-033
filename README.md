@@ -5,10 +5,14 @@
 ---
 
 ## 🧠 About Me  
-I’m a passionate developer blending **physics, coding, and AI** to build technology that goes beyond imagination.  
-Currently studying **Physics** at AFIT and documenting my coding/dev journey here on GitHub.  
 
-💡 I love turning ideas into **scalable, elegant solutions** and believe in writing code that not only works — but **feels like magic**.  
+I’m a developer with a growing passion for blending **web development** and **data science**.  
+
+- 🌐 On the web side, I craft responsive, user-focused applications with **React, Tailwind, Bootstrap, and modern JavaScript**.  
+- 📊 On the data side, I explore insights using **Python, Pandas, and Jupyter Notebooks**, recently diving into real estate market analysis and visualization.  
+- 🚀 My long-term vision is to combine both worlds — building data-driven web applications that are not only functional but also insightful.  
+
+I believe good code should be **clean, scalable, and impactful** — whether it’s powering a sleek UI or crunching thousands of data rows.  
 
 ---
 
