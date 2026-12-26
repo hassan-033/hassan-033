@@ -49,8 +49,8 @@ I believe good code should be **clean, scalable, and impactful** — whether it�
 ---
 
 ## 🌍 Connect With Me  
-- 💼 [LinkedIn](https://www.linkedin.com/in/hassan-olaitan)  
-- 🖥️ [Portfolio](https://hassan-olaitan.vercel.app/)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/hassan-olaitan-bb4395337/)  
+- 🖥️ [Portfolio]()  https://hassan-olaitan-portfolio.vercel.app/
 - 📫 Reach me: **hassanolaitan033@gmail.com**  
 
 ---
