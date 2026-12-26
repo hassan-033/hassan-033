@@ -1,82 +1,59 @@
-# 👋 Hi there, I'm Hassan Olaitan
+# Hassan Olaitan
 
-🚀 Frontend Engineer | Data Science Enthusiast |  Problem Solver  
+**Applied AI Engineering · Software Systems · Scientific Computing**
 
----
+I build software systems that solve practical problems. My interests sit at the intersection of software engineering, artificial intelligence, scientific computing and technology-driven innovation.
 
-## 🧠 About Me  
+I'm a Physics with Electronics undergraduate at the Air Force Institute of Technology, Kaduna, with a growing focus on building intelligent applications, integrating systems and translating complex problems into practical technical solutions.
 
-I’m a developer with a growing passion for blending **web development** and **data science**.  
+I approach engineering through first principles: understand the problem, investigate its underlying structure, experiment with possible solutions, and build systems that are useful, maintainable and adaptable.
 
-- 🌐 On the web side, I craft responsive, user-focused applications with **React, Tailwind, Bootstrap, and modern JavaScript**.  
-- 📊 On the data side, I explore insights using **Python, Pandas, and Jupyter Notebooks**, recently diving into real estate market analysis and visualization.  
-- 🚀 My long-term vision is to combine both worlds — building data-driven web applications that are not only functional but also insightful.  
+## What I Work On
 
-I believe good code should be **clean, scalable, and impactful** — whether it’s powering a sleek UI or crunching thousands of data rows.  
+- **Applied AI Engineering** — AI workflows, LLM integration, retrieval systems and intelligent application development.
+- **Software Engineering** — Python development, backend systems, APIs and frontend applications.
+- **Systems Integration** — Connecting software platforms, services and existing infrastructure.
+- **Scientific Computing** — Computational modelling, machine learning and programming applied to scientific problems.
+- **Technology & Innovation** — Exploring how technology can address institutional, educational and business challenges.
 
----
+## Selected Work
 
-## 💼 What I Do  
-- 🌐 **Web Development** (HTML, CSS, JavaScript, React)  
-- 🤖 **AI & Data Exploration** (Python, Pandas, Machine Learning basics)  
-- ⚡ **Hardware + Software Integration** (Arduino, sensors, AR, IoT for VisioX project)  
-- 🎨 **Design-to-Code** with a minimalist, professional touch  
+A few areas where I've been applying these interests:
 
----
+- **FleetIQ** — An institutional fleet intelligence prototype exploring fleet operations, fuel analytics, maintenance monitoring and AI-assisted insights.
+- **Learning Hub Africa** — Educational technology and platform development, including student onboarding, timetable processing and administrative tools.
+- **AI Systems Integration** — Exploring Python-based AI services, workflow orchestration and integration with existing enterprise software.
+- **Scientific Computing** — Exploring machine learning, explainability and physics-informed approaches to computational problems.
 
-## 🛠️ Tech Stack & Tools  
-- **Languages:** JavaScript, Python, C  
-- **Frontend:** React, Tailwind, Bootstrap  
-- **Backend (learning):** Node.js, Express  
-- **Data:** Pandas, Plotly, Jupyter  
-- **Other:** Git/GitHub, Arduino, Figma  
+More about my work and projects: [hassan-olaitan-portfolio.vercel.app](https://hassan-olaitan-portfolio.vercel.app/)
 
----
+## Technical Interests & Tools
 
-## 🛠️ What I’m Working On  
-- 🔬 **VisioX** – AR smart glasses with sensors + AI integration  
-- 📊 **hacad-devlog** – documenting my coding + data exploration journey  
-- 🎯 Preparing for a career as a **Full Stack Engineer** with strong data skills  
+**Languages:** Python, JavaScript, TypeScript, C
 
----
+**Backend & APIs:** FastAPI, REST APIs, SQLAlchemy
 
-## 🎯 Fun Facts  
-- 🧩 Love solving problems that look impossible at first glance  
-- 🎮 Gamer at night, coder in the morning  
-- 🥋 Obsessed with strategy, chess, and psychological warfare (Ayanokoji style 😉)  
-- 📚 Always learning — from physics to AI to design psychology  
+**Frontend:** React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap
 
----
+**AI & Data:** Dify, LLM integration, Pandas, NumPy, machine learning
 
-## 🌍 Connect With Me  
-- 💼 [LinkedIn](https://www.linkedin.com/in/hassan-olaitan-bb4395337/)  
-- 🖥️ [Portfolio]()  https://hassan-olaitan-portfolio.vercel.app/
-- 📫 Reach me: **hassanolaitan033@gmail.com**  
+**Databases & Infrastructure:** SQL, Qdrant, Redis, Git, GitHub, Vercel
 
----
+My toolkit continues to evolve as I work on increasingly complex problems.
 
-## 📊 GitHub Stats  
+## Beyond Software
 
-![Hacad's GitHub stats](https://github-readme-stats.vercel.app/api?username=hassan-033&show_icons=true&theme=tokyonight)  
+My academic background in Physics with Electronics influences how I approach engineering: I enjoy understanding how systems behave, identifying relationships between variables and using mathematical and computational tools to investigate problems.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-033&layout=compact&theme=tokyonight)
+I'm particularly interested in computational space physics, intelligent systems, entrepreneurship and the role of technology in developing people and institutions.
+
+## Connect
+
+- **Portfolio:** [hassan-olaitan-portfolio.vercel.app](https://hassan-olaitan-portfolio.vercel.app/)
+- **LinkedIn:** [Hassan Olaitan](https://www.linkedin.com/in/hassan-olaitan-bb4395337/)
+- **Email:** hassanolaitan033@gmail.com
+- **GitHub:** [@hassan-033](https://github.com/hassan-033)
 
 ---
 
-## 🛠️ Tech I Use  
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)  
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
-
----
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="600"/>
-
-
-✨ *“Great code is precise, adaptable, and unforgettable.”*
+*Think beyond. Build what matters. Lead with purpose.*
